@@ -13,6 +13,11 @@ export const publications: AchievementItem[] = [
 ]
 
 export const certifications: AchievementItem[] = [
+    {
+    title: 'The Art and Science of Prompt Engineering using Claude (2026)',
+    subtitle: 'Udemy',
+    href: 'https://www.udemy.com/certificate/UC-da07f144-b589-446b-b293-802ce5ac203f/',
+  },
   {
     title: 'Spark and Python for Big Data with PySpark (2026)',
     subtitle: 'Udemy',
