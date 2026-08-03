@@ -6,6 +6,11 @@ export interface AchievementItem {
 
 export const publications: AchievementItem[] = [
   {
+    title: '[LCSNet--FedPerGC: An Efficient Federated Learning Framework for Rice Leaf Disease Classification in the Mekong Delta]',
+    subtitle: 'Computers and Electronics in Agriculture, Q1, IF 10.3, JCR 2025, Elsevier, 2025',
+    href: 'https://www.sciencedirect.com/science/article/pii/S0168169926008471',
+  },
+  {
     title: '[Analyzing the Impact of Non-IID Data Distribution in Federated Learning for Rice Leaf Disease Classification]',
     subtitle: 'Proceedings of the 1st SSRC Conference, Vol. 2, No. 1, 2026',
     href: 'https://ssrc.fit.iuh.edu.vn/conf/article/view/247',
