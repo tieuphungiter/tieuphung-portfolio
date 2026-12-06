@@ -13,11 +13,23 @@ const logos = [
     src: '/uc-davis-coursera.webp',
     alt: 'UC Davis – Coursera',
   },
+  {
+    src: '/udemy.png',
+    alt: 'Udemy',
+  },
+  {
+    src: '/IBM.png',
+    alt: 'IBM',
+  },
+  {
+    src: '/Elsevier_logo_2019.svg.webp',
+    alt: 'Elsevier',
+  },
 ]
 
 export default function LogoStrip() {
   return (
-    <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-3">
+    <div className="grid grid-cols-2 sm:grid-cols-6 gap-3 mb-3">
       {logos.map((logo) => (
         <div
           key={logo.src}
