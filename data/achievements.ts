@@ -18,7 +18,17 @@ export const publications: AchievementItem[] = [
 ]
 
 export const certifications: AchievementItem[] = [
-    {
+  {
+    title: 'Claude Certified Architect - Foundations (2026)',
+    subtitle: 'Anthropic',
+    href: 'https://www.credly.com/badges/c097aabb-0d04-4fac-814d-93bc07bceca2',
+  },
+  {
+    title: 'Claude Certified Developer - Foundations (2026)',
+    subtitle: 'Anthropic',
+    href: 'https://www.credly.com/badges/3d2c85c9-fa18-4589-84b6-8a41ef8afced',
+  },
+  {
     title: 'The Art and Science of Prompt Engineering using Claude (2026)',
     subtitle: 'Udemy',
     href: 'https://www.udemy.com/certificate/UC-da07f144-b589-446b-b293-802ce5ac203f/',
@@ -35,7 +45,7 @@ export const certifications: AchievementItem[] = [
   },
 {
     title: 'Python for Data Science, AI & Development (2024)',
-    subtitle: 'Coursera',
+    subtitle: 'IBM & Coursera',
     href: 'https://coursera.org/verify/RST7Q8PBEHDU',
   },
   {
