@@ -6,6 +6,7 @@ import Experience from '@/components/Experience'
 import Academic from '@/components/Academic'
 import Contact from '@/components/Contact'
 import ChatBox from '@/components/ChatBox'
+import LogoStrip from '@/components/LogoStrip'
 
 export default function Home() {
   return (
@@ -26,6 +27,9 @@ export default function Home() {
           <Experience />
           <Academic />
         </div>
+
+        {/* Logo strip */}
+        <LogoStrip />
 
         {/* Footer bar */}
         <Contact />
