@@ -1,3 +1,5 @@
+const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? ''
+
 const logos = [
   {
     src: '/claude-certified-architect-foundations%20(513).png',
@@ -22,7 +24,7 @@ export default function LogoStrip() {
           className="flex items-center justify-center h-24 p-4 rounded-2xl border border-zinc-800 bg-[#111111]"
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={logo.src} alt={logo.alt} className="max-h-full w-auto max-w-full object-contain" />
+          <img src={`${BASE}${logo.src}`} alt={logo.alt} className="max-h-full w-auto max-w-full object-contain" />
         </div>
       ))}
     </div>
